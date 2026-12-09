@@ -1,0 +1,10 @@
+#N canvas 720 331 450 300 10;
+#X obj 175 88 inlet~;
+#X obj 183 180 outlet~;
+#X obj 277 84 inlet;
+#X obj 277 105 switch~;
+#X obj 254 154 chorusr;
+#X connect 0 0 1 0;
+#X connect 0 0 4 0;
+#X connect 2 0 3 0;
+#X connect 4 0 1 0;
